@@ -2,4 +2,15 @@
   http://www.oracle.com/technetwork/java/javase/downloads/index.html
 2、安装NetBeans IDE 7.2 
   http://netbeans.org/downloads/
-3、打开NetBeans，团队开发 -> Git -> 克隆... -> 资源库URL：git://github.com/ysc/APDPlat.git -> master -> 选择本地保存目录
+3、安装tomcat
+  http://tomcat.apache.org
+4、配置tomcat，在NetBeans的 工具 -> 服务器 -> 添加服务器 -> Apache Tomcat 选择tomcat目录。
+5、安装mysql，字符编码为utf-8，用户名和密码设置为root。
+  http://www.mysql.com/downloads/
+6、如果mysql数据库的用户名和密码不是root，则打开APDPlat_Web -> 其他源 -> src/main/resources -> db.local.properties，在这个文件里面可以设置数据库的类型以及用户名和密码。
+7、打开NetBeans，团队开发 -> Git -> 克隆... -> 资源库URL：git://github.com/ysc/APDPlat.git -> master -> 选择本地保存目录
+8、在APDPlat_Core上单击右键，选择构建，控制台输出构建信息，从网上下载依赖的Jar文件，直等到提示BUILD SUCCESS为止。
+9、在APDPlat_Module上单击右键，选择构建，控制台输出构建信息，从网上下载依赖的Jar文件，直等到提示BUILD SUCCESS为止。
+10、在APDPlat_Web上单击右键，选择运行 -> 选择部署服务器 -> Apache Tomcat，控制台输出构建信息，生成可运行的War包，启动tomcat并弹出网页登陆界面。
+11、使用默认的用户名admin和密码admin登陆系统。
+
