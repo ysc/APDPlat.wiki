@@ -1,0 +1,5 @@
+1、安装JDK
+  http://www.oracle.com/technetwork/java/javase/downloads/index.html
+2、安装NetBeans IDE 7.2 
+  http://netbeans.org/downloads/
+3、打开NetBeans，团队开发 -> Git -> 克隆... -> 资源库URL：git://github.com/ysc/APDPlat.git -> master -> 选择本地保存目录
