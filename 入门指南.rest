@@ -29,12 +29,12 @@
 
 10、打开NetBeans，团队开发 -> Git -> 克隆... -> 资源库URL：git@github.com:yourAccount/APDPlat.git -> 选择私有密钥文件并输入密码 -> master -> 选择本地保存目录
 
-11、如果mysql数据库的用户名和密码不是root，则打开APDPlat_Web -> 其他源 -> src/main/resources -> db.local.properties，在这个文件里面可以设置数据库的类型以及用户名和密码。
+11、如果mysql数据库的用户名和密码不是root，则打开APDPlat_Web -> 其他源 -> src/main/resources -> db.local.properties，在这个文件里面可以设置数据库的类型以及用户名和密码
 
-12、在APDPlat_Core上单击右键，选择构建，控制台输出构建信息，从网上下载依赖的Jar文件，直等到提示BUILD SUCCESS为止。
+12、在APDPlat_Core上单击右键，选择构建，控制台输出构建信息，从网上下载依赖的Jar文件，直等到提示BUILD SUCCESS为止
 
-13、在APDPlat_Module上单击右键，选择构建，控制台输出构建信息，从网上下载依赖的Jar文件，直等到提示BUILD SUCCESS为止。
+13、在APDPlat_Module上单击右键，选择构建，控制台输出构建信息，从网上下载依赖的Jar文件，直等到提示BUILD SUCCESS为止
 
-14、在APDPlat_Web上单击右键，选择运行 -> 选择部署服务器 -> Apache Tomcat，控制台输出构建信息，生成可运行的War包，启动tomcat并弹出网页登陆界面。
+14、在APDPlat_Web上单击右键，选择运行 -> 选择部署服务器 -> Apache Tomcat，控制台输出构建信息，生成可运行的War包，启动tomcat并弹出网页登陆界面
 
-15、使用默认的用户名admin和密码admin登陆系统。
+15、使用默认的用户名admin和密码admin登陆系统
