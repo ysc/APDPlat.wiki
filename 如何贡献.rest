@@ -1,0 +1,14 @@
+采用GitHub方式贡献：
+
+1、创建GitHub账号。
+
+  在页面https://github.com/signup/free申请账号。
+
+2、创建派生项目，即Fork。
+
+  在页面https://github.com/ysc/APDPlat的右上角点击Fork按钮。
+
+3、修改您觉得不满意的地方，修改后推送到您创建的分支版本库中。
+
+4、通过 GitHub 向我发送 Pull Request。
+
