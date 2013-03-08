@@ -22,12 +22,12 @@
 
 3、然后把远程原始分支APDPlat-ysc的代码拉到本地
 
-git fetch APDPlat-ysc
+    git fetch APDPlat-ysc
 
 4、然后合并对方远程原始分支APDPlat-ysc的代码
 
-git merge APDPlat-ysc/master
+    git merge APDPlat-ysc/master
 
 5、最后把最新的代码推送到你的github上
 
-git push origin master
+    git push origin master
