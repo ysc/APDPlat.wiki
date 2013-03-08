@@ -6,4 +6,6 @@ Welcome to the official APDPlat wiki page which holds the most up-to-date inform
 
 [3、如何贡献](https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE)
 
-[4、如何混淆JAVA代码以及如何混淆压缩JS和CSS] (https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86JAVA%E4%BB%A3%E7%A0%81%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86%E5%8E%8B%E7%BC%A9JS%E5%92%8CCSS)
+[4、应用案例](https://github.com/ysc/APDPlat/wiki/%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B)
+
+[5、如何混淆JAVA代码以及如何混淆压缩JS和CSS] (https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86JAVA%E4%BB%A3%E7%A0%81%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86%E5%8E%8B%E7%BC%A9JS%E5%92%8CCSS)
