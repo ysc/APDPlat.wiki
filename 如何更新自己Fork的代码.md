@@ -1,0 +1,32 @@
+以用户appframe为例子：
+
+1、检出自己在github上fork的APDPlat分支（如果已经从netbenas中检出了代码，则此步骤为切换到APDPlat根目录然后执行第二步）
+
+git clone https://github.com/appframe/APDPlat.git
+cd APDPlat
+
+2、增加APDPlat的远程原始分支（用户ysc的分支）到本地
+
+git remote add APDPlat-ysc https://github.com/ysc/APDPlat.git
+
+运行命令：git remote -v你会发现多出来了一个APDPlat-ysc的远程分支。如下： 
+
+APDPlat-ysc     https://github.com/ysc/APDPlat.git (fetch)
+
+APDPlat-ysc     https://github.com/ysc/APDPlat.git (push)
+
+origin  https://github.com/appframe/APDPlat.git (fetch)
+
+origin  https://github.com/appframe/APDPlat.git (push)
+
+3、然后把远程原始分支APDPlat-ysc的代码拉到本地
+
+git fetch APDPlat-ysc
+
+4、然后合并对方远程原始分支APDPlat-ysc的代码
+
+git merge APDPlat-ysc/master
+
+5、最后把最新的代码推送到你的github上
+
+git push origin master
