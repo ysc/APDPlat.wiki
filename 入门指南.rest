@@ -7,6 +7,8 @@
 3、安装tomcat
   http://tomcat.apache.org
 
+  编辑TOMCAT_HOME/conf/server.xml文件，在所使用的端口（默认8080）对应的Connector上增加属性URIEncoding="UTF-8"
+
 4、配置tomcat，在NetBeans的 工具 -> 服务器 -> 添加服务器 -> Apache Tomcat 选择tomcat目录
 
 5、安装mysql，字符编码为utf-8，用户名和密码设置为root
