@@ -31,3 +31,7 @@
 5、最后把最新的代码推送到你的github上
 
     git push origin master
+
+6、给APDPlat-ysc发送Pull Request
+
+    用自己的github账号登陆github网站，打开https://github.com/appframe/APDPlat，点击Pull Request，点击New Pull Request，输入Title简要描述你改进的功能，输入详细的功能说明，然后点击Send pull request，这样就把你的所有commit发送给APDPlat-ysc了
