@@ -22,6 +22,7 @@
 
 8、安装git客户端
   http://msysgit.github.com/
+  安装完成后，所有程序 -> Git -> Git Bash，打开命令提示窗口
 
 9、在本地生成公钥和私钥并把公钥信息加入GitHub以便把代码提交到GitHub
 
