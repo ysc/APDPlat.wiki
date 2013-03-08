@@ -21,7 +21,7 @@
   在页面 https://github.com/ysc/APDPlat 的右上角点击Fork按钮
 
 8、安装git客户端
-  打开http://msysgit.github.com/，选择Git for Windows
+  http://msysgit.github.com/，选择Git for Windows
 
   安装完成后，所有程序 -> Git -> Git Bash，打开命令提示窗口
 
