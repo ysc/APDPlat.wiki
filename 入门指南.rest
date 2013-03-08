@@ -20,7 +20,7 @@
  
   在页面 https://github.com/ysc/APDPlat 的右上角点击Fork按钮
 
-8、安装git客户端
+8、安装git客户端(windows用户)
 
   访问页面 http://msysgit.github.com/，windows用户选择Git for Windows
 
