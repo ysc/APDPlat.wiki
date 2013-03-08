@@ -3,6 +3,7 @@
 1、检出自己在github上fork的APDPlat分支（如果已经从netbenas中检出了代码，则此步骤为切换到APDPlat根目录然后执行第二步）
 
 git clone https://github.com/appframe/APDPlat.git
+
 cd APDPlat
 
 2、增加APDPlat的远程原始分支（用户ysc的分支）到本地
