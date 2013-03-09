@@ -36,8 +36,9 @@
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Module目录 > 取消选中Copy projects into workspace
 
+7、在项目APDPlat_Module上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
 
-7、导入APDPlat_Web
+8、导入APDPlat_Web
 
     cd APDPlat_Web
 
@@ -48,3 +49,5 @@
     cd ..
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Web目录 > 取消选中Copy projects into workspace
+
+9、在项目APDPlat_Web上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
