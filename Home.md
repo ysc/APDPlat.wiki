@@ -1,4 +1,4 @@
-Welcome to the official APDPlat wiki page which holds the most up-to-date information on all things APDPlat. The wiki page can be found here.
+欢迎来到APDPlat的官方wiki，这里汇集了关于APDPlat的所有最新信息。
 
 [1、新手必看](https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B)
 
