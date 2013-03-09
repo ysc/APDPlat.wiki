@@ -14,7 +14,7 @@
 
     mvn eclipse:eclipse
 
-
+    cd ..
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Core目录 > 取消选中Copy projects into workspace
 
@@ -24,6 +24,8 @@
 
     mvn eclipse:eclipse
 
+    cd ..
+
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Module目录 > 取消选中Copy projects into workspace
 
 
@@ -32,6 +34,8 @@
     cd APDPlat_Web
 
     mvn eclipse:eclipse
+
+    cd ..
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Web目录 > 取消选中Copy projects into workspace
 
