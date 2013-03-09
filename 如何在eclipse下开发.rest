@@ -1,14 +1,25 @@
 以用户apdplat为例子：
 
-1、使用git客户端检出项目
+
+1、配置eclipse
+
+    点击eclipse菜单栏Help > Eclipse Marketplace 搜索插件 Maven Integration for Eclipse 并点击安装即可
+
+    点击eclipse菜单栏Help > Eclipse Marketplace 搜索插件 egit 并点击安装即可
+
+2、检出项目
+
+    a、使用git客户端
 
     git clone https://github.com/apdplat/APDPlat.git
 
     cd APDPlat
 
-2、配置eclipse
+    b、使用eclipse git插件
 
-    点击eclipse菜单栏Help > Eclipse Marketplace 搜索插件 Maven Integration for Eclipse 并点击安装即可
+    File > Import... > Git - Projects from Git > URI > URI: git@github.com:apdplat/APDPlat.git > Next > 输入私钥密码 > 选中master > Next > Import as general project > Finish
+
+    cd APDPlat
 
 3、导入APDPlat_Core
 
