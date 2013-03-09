@@ -13,5 +13,6 @@
 4、通过 GitHub 向我发送 Pull Request
 
 5、一起建设WIKI
+
   登陆GitHub，访问https://github.com/ysc/APDPlat/wiki，点击选项卡 Pages，点击New Page 可增加页面。选择已有页面，点击Edit Page 可修改页面。
 
