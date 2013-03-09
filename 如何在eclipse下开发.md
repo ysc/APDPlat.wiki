@@ -39,3 +39,7 @@
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Web目录 > 取消选中Copy projects into workspace
 
+6、在项目APDPlat_Core上单击右键 > Build Path > Configure Build Path...   >  选中Libraries选项 > Add Variable... >  Configure Variables... > News... > 输入Name: M2_REPO Path:C:/Users/ysc/.m2/repository
+
+7、在项目APDPlat_Core上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
+
