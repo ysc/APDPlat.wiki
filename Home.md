@@ -15,3 +15,5 @@
 [6、如何更新自己Fork的代码](https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81)
 
 [7、如何混淆JAVA代码以及如何混淆压缩JS和CSS] (https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86JAVA%E4%BB%A3%E7%A0%81%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86%E5%8E%8B%E7%BC%A9JS%E5%92%8CCSS)
+
+[如何在eclipse下开发](https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91)
