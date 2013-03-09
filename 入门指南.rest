@@ -24,10 +24,11 @@
  
   在页面 https://github.com/ysc/APDPlat 的右上角点击Fork按钮
 
-8、
-  a.安装git客户端(windows用户)
+8、安装git客户端
 
-    访问页面 http://msysgit.github.com/，windows用户选择Git for Windows
+  a.Windows用户
+
+    访问页面 http://msysgit.github.com/，Windows用户选择Git for Windows
 
     安装完成后，所有程序 -> Git -> Git Bash，打开命令提示窗口，输入个人配置信息
   
@@ -35,7 +36,7 @@
 
     git config --global user.email "yourname@yourcompany.com"
 
-  b.安装git客户端(MAC用户)
+  b.Mac用户
 
     访问页面 https://code.google.com/p/git-osx-installer/downloads/list，
     Mac用户下载 git-1.8.1.3-intel-universal-snow-leopard.dmg
@@ -50,10 +51,14 @@
 
   执行5个步骤： https://help.github.com/articles/generating-ssh-keys
 
-10、
+10、使用NetBeans检出代码
+
   a.Windows用户
+
    打开NetBeans，团队开发 -> Git -> 克隆... -> 资源库URL：git@github.com:yourAccount/APDPlat.git -> 选择私有密钥文件并  输入密码 -> master -> 选择本地保存目录
+
   b.Mac用户
+
    打开NetBeans, 团队开发 -> Git -> 克隆... -> 资源库URL：git@github.com:yourAccount/APDPlat.git username: git(此项不能为空，否则可能出错）-> 选择私有密钥文件并  输入密码 -> master -> 选择本地保存目录(clone..时间较长 请勿强制退出NetBeans)
 
 11、如果mysql数据库的用户名和密码不是root，则打开APDPlat_Web -> 其他源 -> src/main/resources -> db.local.properties，在这个文件里面可以设置数据库的类型以及用户名和密码
