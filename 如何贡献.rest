@@ -8,11 +8,15 @@
 
   在页面 https://github.com/ysc/APDPlat 的右上角点击Fork按钮
 
-3、修改您觉得不满意的地方，修改后推送到您创建的分支版本库中
+3、从自己的GitHub库中检出代码，当然可以使用任何自己喜欢的IDE了
 
-4、通过 GitHub 向我发送 Pull Request
+  修正BUG，增加功能，提交到自己的本地库，[更新远程原始分支APDPlat-ysc的代码](https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81)，推送到自己的GitHub分支版本库中
+
+4、通过 GitHub 向远程原始分支APDPlat-ysc发送 Pull Request
+
+  用自己的github账号登陆github网站，打开https://github.com/yourAccount/APDPlat，点击Pull Request，点击New Pull Request，输入Title简要描述你改进的功能，输入详细的功能说明，点击Send pull request，这样就把你的所有commit发送给APDPlat-ysc了
 
 5、一起建设WIKI
 
-  登陆GitHub，访问https://github.com/ysc/APDPlat/wiki，点击选项卡 Pages，点击New Page 可增加页面。选择已有页面，点击Edit Page 可修改页面。
+  登陆GitHub，访问https://github.com/ysc/APDPlat/wiki，点击选项卡 Pages，点击New Page 可增加页面，选择已有页面，点击Edit Page 可修改页面，点击Page History，可查看页面的编辑版本历史，选中两个不同的版本，点击Compare Revisions可查看不同版本的区别，点击Revert Changes，可将页面内容恢复为较低版本。
 
