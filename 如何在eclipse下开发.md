@@ -56,6 +56,6 @@
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Web目录 > 取消选中Copy projects into workspace
 
-    在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven build... > jetty:run
-
 9、在项目APDPlat_Web上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
+
+10、在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven build... > jetty:run-war
