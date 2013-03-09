@@ -1,6 +1,6 @@
 以用户apdplat为例子：
 
-1、检出项目
+1、使用git客户端检出项目
 
     git clone https://github.com/apdplat/APDPlat.git
 
@@ -20,15 +20,15 @@
 
     cd ..
 
-    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Core目录 > 取消选中Copy projects into workspace
+    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Core目录 > 取消选中Copy projects into workspace > Finish
 
-    在项目APDPlat_Core下的pom.xml上单击右键 > Run As > Maven install
+    在项目APDPlat_Core上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
 
-4、在项目APDPlat_Core上单击右键 > Build Path > Configure Build Path...   >  选中Libraries选项 > Add Variable... >  Configure Variables... > News... > 输入Name: M2_REPO Path:C:/Users/ysc/.m2/repository
+    在项目APDPlat_Core上单击右键 > Build Path > Configure Build Path...   >  选中Libraries选项 > Add Variable... >  Configure Variables... > News... > 输入Name: M2_REPO Path:C:/Users/ysc/.m2/repository
 
-5、在项目APDPlat_Core上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
+    以后如果修改了代码，可以在项目APDPlat_Core下的pom.xml上单击右键 > Run As > Maven install来使更改生效
 
-6、导入APDPlat_Module
+4、导入APDPlat_Module
 
     cd APDPlat_Module
 
@@ -38,13 +38,13 @@
 
     cd ..
 
-    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Module目录 > 取消选中Copy projects into workspace
+    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Module目录 > 取消选中Copy projects into workspace > Finish
 
-    在项目APDPlat_Module下的pom.xml上单击右键 > Run As > Maven install
+    在项目APDPlat_Module上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
 
-7、在项目APDPlat_Module上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
+    以后如果修改了代码，可以在项目APDPlat_Module下的pom.xml上单击右键 > Run As > Maven install来使更改生效
 
-8、导入APDPlat_Web
+5、导入APDPlat_Web
 
     cd APDPlat_Web
 
@@ -54,8 +54,11 @@
 
     cd ..
 
-    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Web目录 > 取消选中Copy projects into workspace
+    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Web目录 > 取消选中Copy projects into workspace > Finish
 
-9、在项目APDPlat_Web上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
+    在项目APDPlat_Web上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
 
-10、在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven build... > jetty:run-war
+    以后如果修改了代码，可以在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven install来使更改生效
+
+    第一次：在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven build... > jetty:run-war
+    之后：在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Run Configurations... > 左部Maven Build - APDPlat_Web > Run
