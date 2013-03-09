@@ -10,7 +10,7 @@
 
 3、从自己的GitHub库中检出代码，当然可以使用任何自己喜欢的IDE了
 
-  修正BUG，增加功能，提交到自己的本地库，[更新远程原始分支APDPlat-ysc的代码](https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81)，推送到自己的GitHub分支版本库中
+  修正BUG，增加功能，提交到自己的本地库，更新远程原始分支APDPlat-ysc的代码(方法参考https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81)，和远程原始分支APDPlat-ysc的代码进行合并，如果有冲突则解决冲突，测试，推送到自己的GitHub分支版本库中
 
 4、通过 GitHub 向远程原始分支APDPlat-ysc发送 Pull Request
 
