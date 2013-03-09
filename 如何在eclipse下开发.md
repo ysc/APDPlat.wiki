@@ -61,4 +61,5 @@
     以后如果修改了代码，可以在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven install来使更改生效
 
     第一次：在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven build... > jetty:run-war
+
     之后：在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Run Configurations... > 左部Maven Build - APDPlat_Web > Run
