@@ -7,3 +7,16 @@
     解决方法：
 
     重新安装MYSQL并指定编码为UTF-8
+
+2、第一次连接数据库失败
+
+    问题描述：
+
+    第一次运行出现错误 “java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: NO)“，
+
+    解决方法：
+
+    将数据库用户root的密码设置为root
+    mysql -u root -p
+    use mysql;
+    update user set user="root" where user="root";
