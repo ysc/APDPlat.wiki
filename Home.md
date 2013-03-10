@@ -1,10 +1,12 @@
-欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。
 <!--
 <script type="text/javascript">
 var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
 document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3F55c187b7723ababca7218d628b3ea174' type='text/javascript'%3E%3C/script%3E"));
 </script>
 -->
+
+欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。
+
 讨论QQ群号：178606771（APDPlat）
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">1、新手必看</a>
