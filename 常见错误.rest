@@ -1,4 +1,9 @@
-1、问题描述：第一次运行出现错误 “Incorrect string value: '\xE6\x95\xB0\xE6\x8D\xAE...' for column 'chinese' at row 1”
+1、第一次导入数据失败
+问题描述：
+
+第一次运行出现错误 “Incorrect string value: '\xE6\x95\xB0\xE6\x8D\xAE...' for column 'chinese' at row 1”
 ，此错误位于日志 “第一次注册第一个数据字典: 数据字典 的下一行”。
 
-解决方法：重新安装MYSQL并指定编码为UTF-8
+解决方法：
+
+重新安装MYSQL并指定编码为UTF-8
