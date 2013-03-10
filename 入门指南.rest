@@ -1,11 +1,11 @@
 1、安装JDK
-  http://www.oracle.com/technetwork/java/javase/downloads/index.html
+  <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">下载地址</a>
 
 2、安装NetBeans IDE 7.2 
-  http://netbeans.org/downloads/
+  <a href="http://netbeans.org/downloads/" target="_blank">下载地址</a>
 
 3、安装tomcat
-  http://tomcat.apache.org
+  <a href="http://tomcat.apache.org" target="_blank">下载地址</a>
 
 4、配置tomcat
     
@@ -14,21 +14,21 @@
     编辑TOMCAT_HOME/conf/server.xml文件，在所使用的端口（默认8080）对应的Connector上增加属性URIEncoding="UTF-8"
 
 5、安装mysql，字符编码为utf-8，用户名和密码设置为root
-  http://www.mysql.com/downloads/
+  <a href="http://www.mysql.com/downloads/" target="_blank">下载地址</a>
 
 6、创建GitHub账号
  
-  在页面 https://github.com/signup/free 申请账号
+  在页面 <a href="https://github.com/signup/free" target="_blank">GitHub</a>申请账号
  
 7、登陆GitHub，创建APDPlat的派生项目，即Fork
  
-  在页面 https://github.com/ysc/APDPlat 的右上角点击Fork按钮
+  在页面 <a href="https://github.com/ysc/APDPlat" target="_blank">APDPlat</a>的右上角点击Fork按钮
 
 8、安装git客户端
 
   a.Windows用户
 
-    访问页面 http://msysgit.github.com/，Windows用户选择Git for Windows
+    <a href="http://msysgit.github.com/" target="_blank">下载地址</a>，Windows用户选择Git for Windows
 
     安装完成后，所有程序 -> Git -> Git Bash，打开命令提示窗口，输入个人配置信息
   
@@ -38,7 +38,7 @@
 
   b.Mac用户
 
-    访问页面 https://code.google.com/p/git-osx-installer/downloads/list，
+    <a href="https://code.google.com/p/git-osx-installer/downloads/list" target="_blank">下载地址</a>，
     Mac用户下载 git-1.8.1.3-intel-universal-snow-leopard.dmg
 
     安装 .pkg文件，打开Terminal，输入以下命令
@@ -49,7 +49,7 @@
 
 9、在本地生成公钥和私钥并把公钥信息加入GitHub以便把代码提交到GitHub
 
-  执行5个步骤： https://help.github.com/articles/generating-ssh-keys
+  执行5个步骤： <a href="" target="_blank"></a>https://help.github.com/articles/generating-ssh-keys
 
 10、使用NetBeans检出代码
 
