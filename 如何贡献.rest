@@ -2,11 +2,11 @@
 
 1、创建GitHub账号
 
-  在页面 https://github.com/signup/free 申请账号
+  在页面 <a href="https://github.com/signup/free" target="_blank">GitHub</a> 申请账号
 
 2、登陆GitHub，创建APDPlat的派生项目，即Fork
 
-  在页面 https://github.com/ysc/APDPlat 的右上角点击Fork按钮
+  在页面 <a href="https://github.com/ysc/APDPlat" target="_blank">APDPlat</a> 的右上角点击Fork按钮
 
 3、从自己的GitHub库中检出代码，当然可以使用任何自己喜欢的IDE了
 
