@@ -1,4 +1,4 @@
-欢迎来到APDPlat的官方wiki，这里汇集了关于APDPlat的所有最新信息。
+欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。
 
 讨论QQ群号：178606771（APDPlat）
 
