@@ -17,6 +17,11 @@
     解决方法：
 
     将数据库用户root的密码设置为root
+
+    打开命令行窗口，运行如下目命令：
+
     mysql -u root -p
+
     use mysql;
+
     update user set user="root" where user="root";
