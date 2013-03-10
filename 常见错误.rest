@@ -1,4 +1,5 @@
 1、第一次导入数据失败
+
     问题描述：
 
     第一次运行出现错误 “Incorrect string value: '\xE6\x95\xB0\xE6\x8D\xAE...' for column 'chinese' at row 1”
