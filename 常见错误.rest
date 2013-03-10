@@ -25,3 +25,5 @@
     use mysql;
 
     update user set user="root" where user="root";
+
+    flush privileges;
