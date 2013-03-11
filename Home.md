@@ -12,6 +12,7 @@ document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">1、新手必看</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97" target="_blank">2、入门指南</a>
+
 <a href="http://user.qzone.qq.com/281032878/blog/1362566153" target="_blank">3、APDPlat应用级产品开发平台概观</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B" target="_blank">4、应用案例</a>
