@@ -1,1 +1,0 @@
-<a href="http://user.qzone.qq.com/281032878/blog/1362566153" target="_blank">APDPlat应用级产品开发平台概观</a>
