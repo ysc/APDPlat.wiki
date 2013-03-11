@@ -23,6 +23,7 @@ document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86JAVA%E4%BB%A3%E7%A0%81%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86%E5%8E%8B%E7%BC%A9JS%E5%92%8CCSS" target="_blank">7、如何混淆JAVA代码以及如何混淆压缩JS和CSS</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">8、如何在eclipse下开发</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">8、如何在eclipse下开发（给不用Netbeans的朋友准备的
+）</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">9、常见问题</a>
