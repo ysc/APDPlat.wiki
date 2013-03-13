@@ -13,7 +13,7 @@ document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">2、新手必看</a>
 
-<a href="https://gist.github.com/ysc" target="_blank">3、群邮件存档</a>
+<a href="https://gist.github.com/ysc?sort=created&direction=asc" target="_blank">3、群邮件存档</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97" target="_blank">4、入门指南</a>
 
