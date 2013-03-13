@@ -8,7 +8,7 @@
 
     cd APDPlat
 
-2、增加APDPlat的远程原始分支（用户ysc的分支）到本地
+2、增加APDPlat的远程原始分支（用户ysc的分支）到本地（如果以前已经执行过本操作，则可忽略，当然，需要用git remote -v命令里确认是否有APDPlat-ysc分支）
 
     git remote add APDPlat-ysc https://github.com/ysc/APDPlat.git
 
