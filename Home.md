@@ -13,19 +13,21 @@ document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">2、新手必看</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97" target="_blank">3、入门指南</a>
+<a href="https://gist.github.com/ysc" target="_blank">3、群邮件存档</a>
 
-<a href="http://user.qzone.qq.com/281032878/blog/1362566153" target="_blank">4、APDPlat应用级产品开发平台概观</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97" target="_blank">4、入门指南</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B" target="_blank">5、应用案例</a>
+<a href="http://user.qzone.qq.com/281032878/blog/1362566153" target="_blank">5、APDPlat应用级产品开发平台概观</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE" target="_blank">6、如何贡献</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B" target="_blank">6、应用案例</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81" target="_blank">7、如何更新自己Fork的代码</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE" target="_blank">7、如何贡献</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86JAVA%E4%BB%A3%E7%A0%81%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86%E5%8E%8B%E7%BC%A9JS%E5%92%8CCSS" target="_blank">8、如何混淆JAVA代码以及如何混淆压缩JS和CSS</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81" target="_blank">8、如何更新自己Fork的代码</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">9、如何在eclipse下开发（给不用Netbeans的朋友准备的
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86JAVA%E4%BB%A3%E7%A0%81%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86%E5%8E%8B%E7%BC%A9JS%E5%92%8CCSS" target="_blank">9、如何混淆JAVA代码以及如何混淆压缩JS和CSS</a>
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">10、如何在eclipse下开发（给不用Netbeans的朋友准备的
 ）</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">10、常见问题</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">11、常见问题</a>
