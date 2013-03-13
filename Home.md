@@ -5,7 +5,7 @@ document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3
 </script>
 -->
 
-欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。打算加入讨论QQ群的朋友请务必先查看<a href="https://gist.github.com/ysc" target="_blank">群邮件存档</a>，了解<a href="https://gist.github.com/ysc/5145988" target="_blank">入群须知</a>。
+欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。打算加入讨论QQ群的朋友请务必先查看<a href="https://gist.github.com/ysc?sort=created&direction=asc" target="_blank">群邮件存档</a>，了解<a href="https://gist.github.com/ysc/5145988" target="_blank">入群须知</a>。
 
 讨论QQ群号：178606771（APDPlat）
 
