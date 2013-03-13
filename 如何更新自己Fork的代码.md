@@ -1,5 +1,7 @@
 以用户appframe为例子：
 
+注意事项：在更新自己Fork的代码之前，需要先把自己在本地的更改进行提交。
+
 1、检出自己在github上fork的APDPlat分支（如果已经从netbenas中检出了代码，则此步骤为切换到APDPlat根目录然后执行第二步）
 
     git clone https://github.com/appframe/APDPlat.git
