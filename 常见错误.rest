@@ -2,7 +2,7 @@
 
     问题描述：
 
-    第一次运行出现错误 “Incorrect string value: '\xE6\x95\xB0\xE6\x8D\xAE...' for column 'chinese' at row 1”,此错误位于日志 “第一次注册第一个数据字典: 数据字典” 的下一行。
+    第一次运行出现错误 “Incorrect string value: '\xE6\x95\xB0\xE6\x8D\xAE...' for column 'chinese' at row 1”,此错误位于日志 “第一次注册第一个数据字典: 数据字典” 的下一行
 
     解决方法：
 
@@ -12,7 +12,7 @@
 
     问题描述：
 
-    第一次运行出现错误 “java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: NO)“，
+    第一次运行出现错误 “java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: NO)“
 
     解决方法：
 
@@ -27,3 +27,13 @@
     update user set user="root" where user="root";
 
     flush privileges;
+
+3、第一次运行中文分词报错
+
+    问题描述：
+
+    第一次运行出现错误“Caused by: net.paoding.analysis.exception.PaodingAnalysisException: dic home should not be a file, but a directory!”
+
+    解决方法：
+
+    签出的项目APDPlat所在的路径不能有空格，以后会使用MMSEG4J替换庖丁分词器
