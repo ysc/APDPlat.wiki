@@ -1,11 +1,17 @@
 以用户apdplat为例子：
 
 
-1、配置eclipse
+1、配置eclipse/maven/git
 
     点击eclipse菜单栏Help > Eclipse Marketplace 搜索插件 Maven Integration for Eclipse 并点击安装即可
 
     点击eclipse菜单栏Help > Eclipse Marketplace 搜索插件 egit 并点击安装即可
+
+    `下载maven <http://maven.apache.org/download.cgi>`_ , 解压maven，编辑MAVEN_HOME/conf/settings.xml, 指定localRepository, 将MAVEN_HOME/bin加入Path环境变量
+
+    点击eclipse菜单栏Windows -> Preferences -> Maven -> Installations -> Add... -> MAVEN_HOME ,这样eclipse和控制台就用同一个maven了
+
+在开始下面的检出步骤之前，要确认已经完成了 `入门指南 <https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97>`_ 里面的 步骤5-8
 
 2、检出项目
 
