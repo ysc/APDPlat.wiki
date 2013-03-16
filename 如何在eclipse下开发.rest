@@ -15,27 +15,23 @@
 
 2、检出项目
 
-    a、使用git客户端
+    a、使用git客户端（缺点是不能在eclipse中对git进行可视化操作，只适用于不需要IDE只需要秩序程序的情况）
 
     git clone https://github.com/apdplat/APDPlat.git
-
-    cd APDPlat
 
     b、使用eclipse git插件
 
     File > Import... > Git - Projects from Git > URI > URI: git@github.com:apdplat/APDPlat.git > Next > 输入私钥密码 > 选中master > Next > Import as general project > Finish
 
-    cd APDPlat
+3、生成eclipse项目配置文件
 
-3、导入APDPlat_Core
-
-    cd APDPlat_Core
+    打开命令行终端，切换到刚检出的APDPlat目录，执行
 
     mvn eclipse:eclipse
 
     mvn install
 
-    cd ..
+4、导入APDPlat_Core
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Core目录 > 取消选中Copy projects into workspace > Finish
 
@@ -45,15 +41,7 @@
 
     以后如果修改了代码，可以在项目APDPlat_Core下的pom.xml上单击右键 > Run As > Maven install来使更改生效
 
-4、导入APDPlat_Module
-
-    cd APDPlat_Module
-
-    mvn eclipse:eclipse
-
-    mvn install
-
-    cd ..
+5、导入APDPlat_Module
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Module目录 > 取消选中Copy projects into workspace > Finish
 
@@ -61,15 +49,7 @@
 
     以后如果修改了代码，可以在项目APDPlat_Module下的pom.xml上单击右键 > Run As > Maven install来使更改生效
 
-5、导入APDPlat_Web
-
-    cd APDPlat_Web
-
-    mvn eclipse:eclipse
-
-    mvn install
-
-    cd ..
+6、导入APDPlat_Web
 
     File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Web目录 > 取消选中Copy projects into workspace > Finish
 
