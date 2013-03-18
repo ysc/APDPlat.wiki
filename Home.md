@@ -25,14 +25,16 @@
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">10、如何在eclipse下开发（给不用Netbeans的朋友准备的
 ）</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">11、常见错误</a>
+<a href="https://github.com/ysc/APDPlat/wiki/TortoiseGit%E5%AF%86%E9%92%A5%E7%9A%84%E9%85%8D%E7%BD%AE" target="_blank">11、 TortoiseGit密钥的配置</a>
 
-<a href="http://ysc.github.com/APDPlat/" target="_blank">12、 APDPlat官方网站</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">12、常见错误</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">13、APDPlat_Core API文档</a>
+<a href="http://ysc.github.com/APDPlat/" target="_blank">13、APDPlat官方网站</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">14、APDPlat_Module API文档</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">14、APDPlat_Core API文档</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">15、APDPlat_Core 在线源代码阅读</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">15、APDPlat_Module API文档</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">16、APDPlat_Module 在线源代码阅读</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">16、APDPlat_Core 在线源代码阅读</a>
+
+<a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">17、APDPlat_Module 在线源代码阅读</a>
