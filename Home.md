@@ -24,3 +24,13 @@
 ）</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">11、常见错误</a>
+
+<a href="http://ysc.github.com/APDPlat/" target="_blank">12、 APDPlat官方网站</a>
+
+<a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">13、APDPlat_Core API文档</a>
+
+<a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">14、APDPlat_Module API文档</a>
+
+<a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">15、APDPlat_Core 在线源代码阅读</a>
+
+<a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">16、APDPlat_Module 在线源代码阅读</a>
