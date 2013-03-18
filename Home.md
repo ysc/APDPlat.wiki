@@ -1,4 +1,4 @@
-![APDPlat LOGO](images/logo_apdplat.png)
+![APDPlat LOGO](https://github.com/ysc/APDPlat/wiki/images/logo_apdplat.png)
 
 欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。打算加入讨论QQ群的朋友请务必先查看<a href="https://gist.github.com/ysc?sort=created&direction=asc" target="_blank">群邮件存档</a>，了解<a href="https://gist.github.com/ysc/5145988" target="_blank">入群须知</a>。APDPlat倡导的是我为人人，人人为我的开源奉献协作精神。一切以提高技术为宗旨，一切以把coding当成艺术为指导。
 
