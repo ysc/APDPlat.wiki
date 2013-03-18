@@ -13,14 +13,8 @@
 
 在开始下面的检出步骤之前，要确认已经完成了 `入门指南 <https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97>`_ 里面的 步骤5-8
 
-2、检出项目
-
-    a、使用git客户端（缺点是不能在eclipse中对git进行可视化操作，只适用于不需要IDE只需要秩序程序的情况）
-
-    git clone https://github.com/apdplat/APDPlat.git
-
-    b、使用eclipse git插件
-
+2、使用eclipse git插件检出项目
+    
     File > Import... > Git - Projects from Git > URI > URI: git@github.com:apdplat/APDPlat.git > Next > 输入私钥密码 > 选中master > Next > Import as general project > Finish
 
 3、生成eclipse项目配置文件
