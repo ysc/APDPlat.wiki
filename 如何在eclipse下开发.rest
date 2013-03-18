@@ -3,9 +3,9 @@
 
 1、配置eclipse/maven/git
 
-    点击eclipse菜单栏Help > Eclipse Marketplace 搜索插件 Maven Integration for Eclipse 并点击安装即可
+    点击eclipse菜单栏Help -> Eclipse Marketplace 搜索插件 Maven Integration for Eclipse 并点击安装即可
 
-    点击eclipse菜单栏Help > Eclipse Marketplace 搜索插件 egit 并点击安装即可
+    点击eclipse菜单栏Help -> Eclipse Marketplace 搜索插件 egit 并点击安装即可
 
     `下载maven <http://maven.apache.org/download.cgi>`_ , 解压maven，编辑MAVEN_HOME/conf/settings.xml, 指定localRepository, 将MAVEN_HOME/bin加入Path环境变量
 
@@ -15,7 +15,7 @@
 
 2、使用eclipse git插件检出项目
     
-    File > Import... > Git - Projects from Git > URI > URI: git@github.com:apdplat/APDPlat.git > Next > 输入私钥密码 > 选中master > Next > Import as general project > Finish
+    File -> Import... -> Git - Projects from Git -> URI -> URI: git@github.com:apdplat/APDPlat.git -> Next -> 输入私钥密码 -> 选中master -> Next -> Import as general project -> Finish
 
 3、生成eclipse项目配置文件
 
@@ -27,30 +27,26 @@
 
 4、导入APDPlat_Core
 
-    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Core目录 > 取消选中Copy projects into workspace > Finish
+    File -> Import... -> Existing Projects into Workspace -> Select root directory: APDPlat_Core目录 -> 取消选中Copy projects into workspace -> Finish
 
-    在项目APDPlat_Core上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
+    在项目APDPlat_Core上单击右键 -> Properties -> Resource -> Text file encoding -> Other: UTF-8
 
-    在项目APDPlat_Core上单击右键 > Build Path > Configure Build Path...   >  选中Libraries选项 > Add Variable... >  Configure Variables... > News... > 输入Name: M2_REPO Path:C:/Users/ysc/.m2/repository
+    在项目APDPlat_Core上单击右键 -> Build Path -> Configure Build Path...   ->  选中Libraries选项 -> Add Variable... ->  Configure Variables... -> News... -> 输入Name: M2_REPO Path:C:/Users/ysc/.m2/repository
 
-    以后如果修改了代码，可以在项目APDPlat_Core下的pom.xml上单击右键 > Run As > Maven install来使更改生效
+    以后如果修改了代码，可以在项目APDPlat_Core下的pom.xml上单击右键 -> Run As -> Maven install来使更改生效
 
 5、导入APDPlat_Module
 
-    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Module目录 > 取消选中Copy projects into workspace > Finish
+    File -> Import... -> Existing Projects into Workspace -> Select root directory: APDPlat_Module目录 -> 取消选中Copy projects into workspace -> Finish
 
-    在项目APDPlat_Module上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
+    在项目APDPlat_Module上单击右键 -> Properties -> Resource -> Text file encoding -> Other: UTF-8
 
-    以后如果修改了代码，可以在项目APDPlat_Module下的pom.xml上单击右键 > Run As > Maven install来使更改生效
+    以后如果修改了代码，可以在项目APDPlat_Module下的pom.xml上单击右键 -> Run As -> Maven install来使更改生效
 
 6、导入APDPlat_Web
 
-    File > Import... > Existing Projects into Workspace > Select root directory: APDPlat_Web目录 > 取消选中Copy projects into workspace > Finish
+    File -> Import... -> Existing Projects into Workspace -> Select root directory: APDPlat_Web目录 -> 取消选中Copy projects into workspace -> Finish
 
-    在项目APDPlat_Web上单击右键 > Properties > Resource > Text file encoding > Other: UTF-8
+    在项目APDPlat_Web上单击右键 -> Properties -> Resource -> Text file encoding -> Other: UTF-8
 
-    以后如果修改了代码，可以在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven install来使更改生效
-
-    第一次：在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Maven build... > jetty:run-war
-
-    之后：在项目APDPlat_Web下的pom.xml上单击右键 > Run As > Run Configurations... > 左部Maven Build - APDPlat_Web > Run
+    在项目APDPlat_Web下的pom.xml上单击右键 -> Run As -> Maven build... -> 在Goals后面的文本框中输入：jetty:run-war -> Run （执行此步骤之后，会在 Run Configurations... -> 左部Maven Build 下创建运行配置 APDPlat_Web ，以后运行WEB SERVER则运行此配置即可）
