@@ -1,8 +1,12 @@
 ![APDPlat LOGO](https://github.com/ysc/APDPlat/wiki/images/logo_apdplat.png)
 
-欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。打算加入讨论QQ群的朋友请务必先查看<a href="https://gist.github.com/ysc?sort=created&direction=asc" target="_blank">群邮件存档</a>，了解<a href="https://gist.github.com/ysc/5145988" target="_blank">入群须知</a>。APDPlat倡导的是我为人人，人人为我的开源奉献协作精神。一切以提高技术为宗旨，一切以把coding当成艺术为指导。
+欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。
 
-讨论QQ群号：178606771（APDPlat）
+APDPlat倡导的是我为人人，人人为我的开源奉献协作精神。一切以提高技术为宗旨，一切以把coding当成艺术为指导。
+
+APDPlat不是针对【业务人员】的【快速开发平台】，而是针对【JAVA工程师】的【应用级产品开发平台】，我们希望加入APDPlat的朋友对coding有激情，追求coding的艺术，所以不愿意看代码的或是看不懂代码的就不适合使用APDPlat。
+
+打算加入讨论QQ群的朋友请务必先查看<a href="https://gist.github.com/ysc?sort=created&direction=asc" target="_blank">群邮件存档</a>，了解<a href="https://gist.github.com/ysc/5145988" target="_blank">入群须知</a>。讨论QQ群号：178606771（APDPlat）
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A3%B0%E6%98%8E" target="_blank">1、声明</a>
 
