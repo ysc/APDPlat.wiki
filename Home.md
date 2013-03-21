@@ -1,6 +1,6 @@
-![APDPlat LOGO](https://github.com/ysc/APDPlat/wiki/images/logo_apdplat.png)
+<a href="http://apdplat.org/" target="_blank">![APDPlat LOGO](https://github.com/ysc/APDPlat/wiki/images/logo_apdplat.png)</a>
 
-欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有最新信息。
+欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有开发文档，其他进一步的信息请访问：<a href="http://apdplat.org/" target="_blank">APDPlat官方网站</a>
 
 APDPlat倡导的是我为人人，人人为我的开源奉献协作精神。一切以提高技术为宗旨，一切以把coding当成艺术为指导。
 
