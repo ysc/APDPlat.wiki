@@ -33,16 +33,14 @@ APDPlat不是针对【业务人员】的【快速开发平台】，而是针对�
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">12、常见错误</a>
 
-<a href="http://ysc.github.com/APDPlat/" target="_blank">13、APDPlat官方网站</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2APDPlat%E5%88%B0JBOSS%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" target="_blank">13、部署APDPlat到JBOSS的注意事项</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">14、APDPlat_Core API文档</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2APDPlat%E5%88%B0Weblogic%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" target="_blank">14、部署APDPlat到Weblogic的注意事项</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">15、APDPlat_Module API文档</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">15、APDPlat_Core API文档</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">16、APDPlat_Core 在线源代码阅读</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">16、APDPlat_Module API文档</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">17、APDPlat_Module 在线源代码阅读</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">17、APDPlat_Core 在线源代码阅读</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2APDPlat%E5%88%B0JBOSS%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" target="_blank">18、部署APDPlat到JBOSS的注意事项</a>
-
-<a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2APDPlat%E5%88%B0Weblogic%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" target="_blank">19、部署APDPlat到Weblogic的注意事项</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">18、APDPlat_Module 在线源代码阅读</a>
