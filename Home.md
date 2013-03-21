@@ -44,3 +44,5 @@ APDPlat不是针对【业务人员】的【快速开发平台】，而是针对�
 <a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">17、APDPlat_Module 在线源代码阅读</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2APDPlat%E5%88%B0JBOSS%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" target="_blank">18、部署APDPlat到JBOSS的注意事项</a>
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2APDPlat%E5%88%B0Weblogic%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" target="_blank">19、部署APDPlat到Weblogic的注意事项</a>
