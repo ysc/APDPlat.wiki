@@ -37,3 +37,13 @@
     解决方法：
 
     签出的项目APDPlat所在的路径不能有空格，以后会使用MMSEG4J替换庖丁分词器
+
+4、第一次启动抛出异常java.lang.VerifyError
+
+    问题描述：
+
+    第一次运行出现错误“Caused by: java.lang.VerifyError: Expecting a stackmap frame at branch target 24 in method com.apdplat.platform.spring.APDPlatContextLoaderListener.contextInitialized(Ljavax/servlet/ServletContextEvent;)V at offset 16”
+
+    解决方法：
+
+    在catalina.sh（catalina.bat）的JAVA_OPTS中配置-XX:-UseSplitVerifier
