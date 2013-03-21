@@ -47,3 +47,13 @@
     解决方法：
 
     在catalina.sh（catalina.bat）的JAVA_OPTS中配置-XX:-UseSplitVerifier
+
+5、系统启动抛出异常org.hibernate.exception.GenericJDBCException: could not get table metadata: BackupLog
+
+    问题描述：
+
+    系统启动运行出现错误“ERROR [org.hibernate.util.JDBCExceptionReporter] - Can't create/write to file '/tmp/#sql_911_0.MYI' (Errcode: 13)2013-03-22 03:29:16,383 [localhost-startStop-1] ERROR [org.hibernate.tool.hbm2ddl.SchemaUpdate] - could not complete schema update org.hibernate.exception.GenericJDBCException: could not get table metadata: BackupLog”
+
+    解决方法：
+
+    chmod 777 /tmp
