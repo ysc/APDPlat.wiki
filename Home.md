@@ -2,11 +2,7 @@
 
 欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有开发文档，其他进一步的信息请访问：<a href="http://apdplat.org/" target="_blank">APDPlat官方网站</a> 
 
-<a href="http://apdplat.net" target="_blank">APDPlat在线Demo</a> 
-
-用户：admin
-
-密码：admin
+<a href="http://apdplat.net" target="_blank">APDPlat在线Demo</a>   用户：admin  密码：admin
 
 APDPlat倡导的是我为人人，人人为我的开源奉献协作精神。一切以提高技术为宗旨，一切以把coding当成艺术为指导。
 
