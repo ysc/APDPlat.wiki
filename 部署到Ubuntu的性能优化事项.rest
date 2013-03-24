@@ -64,7 +64,7 @@
 
     在APDPlat_Web项目的pom.xml文件中找到maven-antrun-plugin插件，取消注释。
 
-    在每一个项目的pom.xml文件中找到yuicompressor-maven-plugin插件，取消注释。
+    在每一个项目的pom.xml文件中找到yuicompressor-maven-plugin插件，取消注释。找到maven-compiler-plugin，将属性debug设置为false。
 
     在APDPlat目录下重新执行mvn install，构建成功后使用APDPlat_Web项目的target目录下的APDPlat_Web-2.2文件夹里面的内容来部署到Tomcat，而不是APDPlat_Web-2.2.war。
 
