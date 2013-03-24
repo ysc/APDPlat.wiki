@@ -57,3 +57,14 @@
     解决方法：
 
     chmod 777 /tmp
+
+6、系统启动抛出异常：java.lang.OutOfMemoryError: PermGen space
+
+    问题描述：
+
+    系统启动运行出现错误“java.lang.OutOfMemoryError: PermGen space”
+
+    解决方法：
+
+    加入JVM参数：-Xms256m -Xmx1000m -XX:MaxNewSize=256m -XX:MaxPermSize=256m
+
