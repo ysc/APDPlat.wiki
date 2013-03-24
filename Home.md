@@ -46,3 +46,5 @@ APDPlat不是针对【业务人员】的【快速开发平台】，而是针对�
 <a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">17、APDPlat_Core 在线源代码阅读</a>
 
 <a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">18、APDPlat_Module 在线源代码阅读</a>
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0Ubuntu%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%BA%8B%E9%A1%B9" target="_blank">19、部署到Ubuntu的性能优化事项</a>
