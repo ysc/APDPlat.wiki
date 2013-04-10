@@ -26,10 +26,6 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0Ubuntu%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%BA%8B%E9%A1%B9" target="_blank">11、部署到Ubuntu的性能优化事项</a>
 
-
-
-
-
 <a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">12、APDPlat_Core API文档</a>
 
 <a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">13、APDPlat_Module API文档</a>
