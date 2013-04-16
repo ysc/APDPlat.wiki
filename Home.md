@@ -2,6 +2,8 @@
 
 欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有开发文档，其他进一步的信息请访问：<a href="http://apdplat.org/" target="_blank">APDPlat官方网站</a> 
 
+<a href="https://github.com/ysc/APDPlat/wiki/APDPlat%E6%BC%94%E7%A4%BA%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E" target="_blank">APDPlat 演示版本 下载 使用说明</a>
+
 <a href="http://pan.baidu.com/share/link?shareid=346617&uk=3157595467" target="_blank">APDPlat UML 设计图</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">1、新手必看</a>
