@@ -7,7 +7,19 @@ APDPlat演示版本已经整合了tomcat、hsqldb、APDPlat、jre和第三方依
 
 APDPlat演示版本下载：
 
-  <a href="http://pan.baidu.com/share/link?shareid=399687&uk=1161206290" target="_blank">未集成JRE适合各个操作系统的APDPlat2.3.1下载地址</a>
+  >未集成JRE的版本：
+
+  ><a href="http://pan.baidu.com/share/link?shareid=399687&uk=1161206290" target="_blank">适合各个操作系统的APDPlat2.3.1下载地址</a>
+
+  >集成JRE的版本：
+
+  ><a href="" target="_blank">Windows 32位操作系统的APDPlat2.3.1下载地址</a>
+
+  ><a href="" target="_blank">Windows 64位操作系统的APDPlat2.3.1下载地址</a>
+
+  ><a href="" target="_blank">Linux 32位操作系统的APDPlat2.3.1下载地址</a>
+
+  ><a href="" target="_blank">Linux 64位操作系统的APDPlat2.3.1下载地址</a>
 
 运行未集成JRE的APDPlat演示版本的前提条件：
 
