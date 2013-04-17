@@ -1,3 +1,5 @@
+注意：hsqldb的数据备份功能不可用，如果您在运行程序的过程中遇到问题，请给我发邮件ysc@apdplat.org。
+
 APDPlat演示版本已经整合了tomcat、hsqldb、APDPlat、jre和第三方依赖jar包。使用的软件及版本：
 
     apache-tomcat-7.0.39
