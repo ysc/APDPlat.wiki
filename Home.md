@@ -4,6 +4,8 @@
 
 APDPlat交流讨论QQ群号：86845093（APDPlat java）<a target="_blank" href="http://wp.qq.com/wpa/qunwpa?idkey=ae6f9db1b461062bc537c0b6fa8f8e2f2458dfbf5417bb0a772f72df5cd913ea"><img border="0" src="http://pub.idqqimg.com/wpa/images/group.png" alt="APDPlat java" title="APDPlat java"></a>
 
+**重要提示：APDPlat所在路径不能包含中文！**
+
 <a href="https://github.com/ysc/APDPlat/wiki/APDPlat%E6%BC%94%E7%A4%BA%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E" target="_blank">APDPlat 演示版本 下载 使用说明</a>
 
 <a href="http://pan.baidu.com/share/link?shareid=346617&uk=3157595467" target="_blank">APDPlat UML 设计图</a>
