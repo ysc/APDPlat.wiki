@@ -44,6 +44,6 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/Java%E5%BA%94%E7%94%A8%E7%BA%A7%E4%BA%A7%E5%93%81%E5%BC%80%E5%8F%91%E5%B9%B3%E5%8F%B0APDPlat%E4%BD%9C%E8%80%85%E6%9D%A8%E5%B0%9A%E5%B7%9D%E4%B8%93%E8%AE%BF" target="_blank">18、Java应用级产品开发平台APDPlat作者杨尚川专访</a>
 
-在中国开源软件推进联盟主办、全球最大中文IT社区CSDN与程序员杂志协办的“2013年度中国优秀开源项目评选”活动中，APDPlat以2094票位居第三，详情请参考公开投票网站：<a href="https://code.csdn.net/2013OSSurvey/gitop/codevote/vote_num" target="_blank">2013年度中国优秀开源项目评选</a> 。
+在中国开源软件推进联盟主办、全球最大中文IT社区CSDN与程序员杂志协办的“2013年度中国优秀开源项目评选”活动中，APDPlat以2094票位居第三，详情请参考公开投票网站：<a href="https://code.csdn.net/2013OSSurvey/gitop/codevote/vote_num" target="_blank">2013年度中国优秀开源项目评选</a> 
 
 友情链接：<a href="http://yangshangchuan.iteye.com/blog/1837935" target="_blank">国内首套免费的《Nutch相关框架视频教程》</a>
