@@ -8,6 +8,8 @@
 
 <a href="http://pan.baidu.com/share/link?shareid=346617&uk=3157595467" target="_blank">APDPlat UML 设计图</a>
 
+<a href="http://pan.baidu.com/share/link?shareid=3429368996&uk=3157595467" target="_blank">APDPlat表结构MySQL</a>
+
 <a href="https://github.com/ysc/APDPlat/wiki/%E8%8D%A3%E8%AA%89%E8%AF%81%E4%B9%A6" target="_blank">荣誉证书</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">1、新手必看</a>
