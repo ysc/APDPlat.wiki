@@ -1,6 +1,6 @@
 <a href="http://apdplat.org/" target="_blank">![APDPlat LOGO](https://github.com/ysc/APDPlat/wiki/images/logo_apdplat.png)</a>
 
-欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有开发文档，其他进一步的信息请访问：<a href="http://apdplat.org/" target="_blank">APDPlat官方网站</a> 
+欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有文档，其他信息请访问：<a href="http://apdplat.org/" target="_blank">APDPlat官方网站</a> 
 
 **重要提示：APDPlat所在路径不能包含中文！**
 
