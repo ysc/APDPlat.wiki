@@ -4,12 +4,6 @@
 
 **重要提示：APDPlat所在路径不能包含中文！**
 
-<a href="https://github.com/ysc/APDPlat/wiki/APDPlat%E6%BC%94%E7%A4%BA%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E" target="_blank">APDPlat 演示版本 下载 使用说明</a>
-
-<a href="http://pan.baidu.com/share/link?shareid=346617&uk=3157595467#dir/path=%2Fuml%E8%AE%BE%E8%AE%A1%E5%9B%BE" target="_blank">APDPlat UML 设计图</a>
-
-<a href="http://pan.baidu.com/share/link?shareid=3429368996&uk=3157595467" target="_blank">APDPlat表结构MySQL</a>
-
 <a href="https://github.com/ysc/APDPlat/wiki/%E8%8D%A3%E8%AA%89%E8%AF%81%E4%B9%A6" target="_blank">荣誉证书</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">1、新手必看</a>
@@ -36,16 +30,22 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0Ubuntu%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%BA%8B%E9%A1%B9" target="_blank">12、部署到Ubuntu的性能优化事项</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">13、APDPlat_Core API文档</a>
+<a href="https://github.com/ysc/APDPlat/wiki/APDPlat%E6%BC%94%E7%A4%BA%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E" target="_blank">13、APDPlat 演示版本下载使用说明</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">14、APDPlat_Module API文档</a>
+<a href="http://pan.baidu.com/share/link?shareid=346617&uk=3157595467#dir/path=%2Fuml%E8%AE%BE%E8%AE%A1%E5%9B%BE" target="_blank">14、APDPlat UML设计图</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">15、APDPlat_Core 在线源代码阅读</a>
+<a href="http://pan.baidu.com/share/link?shareid=3429368996&uk=3157595467" target="_blank">15、APDPlat表结构MySQL</a>
 
-<a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">16、APDPlat_Module 在线源代码阅读</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">16、APDPlat_Core API文档</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E9%85%8D%E7%BD%AEAPDPlat%E4%BD%BF%E7%94%A8Memcached" target="_blank">17、配置APDPlat使用Memcached</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">17、APDPlat_Module API文档</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/Java%E5%BA%94%E7%94%A8%E7%BA%A7%E4%BA%A7%E5%93%81%E5%BC%80%E5%8F%91%E5%B9%B3%E5%8F%B0APDPlat%E4%BD%9C%E8%80%85%E6%9D%A8%E5%B0%9A%E5%B7%9D%E4%B8%93%E8%AE%BF" target="_blank">18、Java应用级产品开发平台APDPlat作者杨尚川专访</a>
+<a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">18、APDPlat_Core 在线源代码阅读</a>
+
+<a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">19、APDPlat_Module 在线源代码阅读</a>
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E9%85%8D%E7%BD%AEAPDPlat%E4%BD%BF%E7%94%A8Memcached" target="_blank">20、配置APDPlat使用Memcached</a>
+
+<a href="https://github.com/ysc/APDPlat/wiki/Java%E5%BA%94%E7%94%A8%E7%BA%A7%E4%BA%A7%E5%93%81%E5%BC%80%E5%8F%91%E5%B9%B3%E5%8F%B0APDPlat%E4%BD%9C%E8%80%85%E6%9D%A8%E5%B0%9A%E5%B7%9D%E4%B8%93%E8%AE%BF" target="_blank">21、Java应用级产品开发平台APDPlat作者杨尚川专访</a>
 
 友情链接：<a href="http://yangshangchuan.iteye.com/blog/1837935" target="_blank">国内首套免费的《Nutch相关框架视频教程》</a>
