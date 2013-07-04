@@ -10,6 +10,8 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97" target="_blank">入门指南</a>
 
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">常见错误</a>
+
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE" target="_blank">如何贡献</a>
@@ -18,11 +20,11 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86JAVA%E4%BB%A3%E7%A0%81%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86%E5%8E%8B%E7%BC%A9JS%E5%92%8CCSS" target="_blank">如何混淆JAVA代码以及如何混淆压缩JS和CSS</a>
 
+<a href="https://github.com/ysc/APDPlat/wiki/CSS%E5%92%8CJS%E5%90%88%E5%B9%B6%E8%AF%B4%E6%98%8E" target="_blank">CSS和JS合并说明</a>
+
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">如何在eclipse下开发（给不用Netbeans的朋友准备的）</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/TortoiseGit%E5%AF%86%E9%92%A5%E7%9A%84%E9%85%8D%E7%BD%AE" target="_blank">TortoiseGit密钥的配置</a>
-
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">常见错误</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2APDPlat%E5%88%B0JBOSS%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" target="_blank">部署APDPlat到JBOSS的注意事项</a>
 
@@ -37,8 +39,6 @@
 <a href="http://pan.baidu.com/share/link?shareid=346617&uk=3157595467#dir/path=%2Fuml%E8%AE%BE%E8%AE%A1%E5%9B%BE" target="_blank">APDPlat UML设计图</a>
 
 <a href="http://pan.baidu.com/share/link?shareid=3429368996&uk=3157595467" target="_blank">APDPlat表结构MySQL</a>
-
-<a href="https://github.com/ysc/APDPlat/wiki/CSS%E5%92%8CJS%E5%90%88%E5%B9%B6%E8%AF%B4%E6%98%8E" target="_blank">CSS和JS合并说明</a>
 
 <a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">APDPlat_Core API文档</a>
 
