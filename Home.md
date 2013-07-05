@@ -12,6 +12,8 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">常见错误</a>
 
+<a href="https://github.com/ysc/APDPlat/wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E6%95%B0%E6%8D%AE%E5%BA%93" target="_blank">支持的数据库</a>
+
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE" target="_blank">如何贡献</a>
