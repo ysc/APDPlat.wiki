@@ -1,14 +1,16 @@
 <a href="http://apdplat.org/" target="_blank">![APDPlat LOGO](https://github.com/ysc/APDPlat/wiki/images/logo_apdplat.png)</a>
 
-欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有文档，其他信息请访问：<a href="http://apdplat.org/" target="_blank">APDPlat官方网站</a> 
+欢迎来到APDPlat的官方Wiki，这里汇集了关于APDPlat的所有文档，其他信息请访问：<a href="http://apdplat.org/" target="_blank">APDPlat官方网站</a>   
 
 **重要提示：APDPlat所在路径不能包含中文！**
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E8%8D%A3%E8%AA%89%E8%AF%81%E4%B9%A6" target="_blank">荣誉证书</a>
+# 快速开始
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">新手必看</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97" target="_blank">入门指南</a>
+
+<a href="https://github.com/ysc/APDPlat/wiki/TortoiseGit%E5%AF%86%E9%92%A5%E7%9A%84%E9%85%8D%E7%BD%AE" target="_blank">TortoiseGit密钥的配置</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">常见错误</a>
 
@@ -16,19 +18,11 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%AF%B9%E9%85%8D%E7%BD%AE%E4%BF%A1%E6%81%AF%E8%BF%9B%E8%A1%8C%E5%8A%A0%E5%AF%86" target="_blank">如何对配置信息进行加密</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
-
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE" target="_blank">如何贡献</a>
-
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81" target="_blank">如何更新自己Fork的代码</a>
+<a href="https://github.com/ysc/APDPlat/wiki/CSS%E5%92%8CJS%E5%90%88%E5%B9%B6%E8%AF%B4%E6%98%8E" target="_blank">CSS和JS合并说明</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86JAVA%E4%BB%A3%E7%A0%81%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%B7%B7%E6%B7%86%E5%8E%8B%E7%BC%A9JS%E5%92%8CCSS" target="_blank">如何混淆JAVA代码以及如何混淆压缩JS和CSS</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/CSS%E5%92%8CJS%E5%90%88%E5%B9%B6%E8%AF%B4%E6%98%8E" target="_blank">CSS和JS合并说明</a>
-
-<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">如何在eclipse下开发（给不用Netbeans的朋友准备的）</a>
-
-<a href="https://github.com/ysc/APDPlat/wiki/TortoiseGit%E5%AF%86%E9%92%A5%E7%9A%84%E9%85%8D%E7%BD%AE" target="_blank">TortoiseGit密钥的配置</a>
+<a href="https://github.com/ysc/APDPlat/wiki/%E9%85%8D%E7%BD%AEAPDPlat%E4%BD%BF%E7%94%A8Memcached" target="_blank">配置APDPlat使用Memcached</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2APDPlat%E5%88%B0JBOSS%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" target="_blank">部署APDPlat到JBOSS的注意事项</a>
 
@@ -36,22 +30,43 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0Ubuntu%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%BA%8B%E9%A1%B9" target="_blank">部署到Ubuntu的性能优化事项</a>
 
-<a href="https://github.com/ysc/APDPlat/wiki/%E9%85%8D%E7%BD%AEAPDPlat%E4%BD%BF%E7%94%A8Memcached" target="_blank">配置APDPlat使用Memcached</a>
+# 快速下载
 
 <a href="https://github.com/ysc/APDPlat/wiki/APDPlat%E6%BC%94%E7%A4%BA%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E" target="_blank">APDPlat 演示版本下载使用说明</a>
+
+# 架构设计
 
 <a href="http://pan.baidu.com/share/link?shareid=346617&uk=3157595467#dir/path=%2Fuml%E8%AE%BE%E8%AE%A1%E5%9B%BE" target="_blank">APDPlat UML设计图</a>
 
 <a href="http://pan.baidu.com/share/link?shareid=3429368996&uk=3157595467" target="_blank">APDPlat表结构MySQL</a>
 
+# 定制开发
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
+
+# 参与开发
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE" target="_blank">如何贡献</a>
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81" target="_blank">如何更新自己Fork的代码</a>
+
+# API文档
+
 <a href="http://ysc.github.com/APDPlat/APDPlat_Core/apidocs/index.html" target="_blank">APDPlat_Core API文档</a>
 
 <a href="http://ysc.github.com/APDPlat/APDPlat_Module/apidocs/index.html" target="_blank">APDPlat_Module API文档</a>
+
+# 在线源码
 
 <a href="http://ysc.github.com/APDPlat/APDPlat_Core/xref/index.html" target="_blank">APDPlat_Core 在线源代码阅读</a>
 
 <a href="http://ysc.github.com/APDPlat/APDPlat_Module/xref/index.html" target="_blank">APDPlat_Module 在线源代码阅读</a>
 
+# 其他
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E8%8D%A3%E8%AA%89%E8%AF%81%E4%B9%A6" target="_blank">荣誉证书</a>
+
 <a href="https://github.com/ysc/APDPlat/wiki/Java%E5%BA%94%E7%94%A8%E7%BA%A7%E4%BA%A7%E5%93%81%E5%BC%80%E5%8F%91%E5%B9%B3%E5%8F%B0APDPlat%E4%BD%9C%E8%80%85%E6%9D%A8%E5%B0%9A%E5%B7%9D%E4%B8%93%E8%AE%BF" target="_blank">Java应用级产品开发平台APDPlat作者杨尚川专访</a>
+
 
 友情链接：<a href="http://yangshangchuan.iteye.com/blog/1837935" target="_blank">国内首套免费的《Nutch相关框架视频教程》</a>
