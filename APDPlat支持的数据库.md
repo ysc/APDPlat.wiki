@@ -1,0 +1,21 @@
+APDPlat共支持10种数据库：
+
+	DB2
+
+	DERBY
+
+	H2
+
+	HSQL
+
+	INFORMIX
+
+	MYSQL
+
+	ORACLE
+
+	POSTGRESQL
+
+	SQL_SERVER
+
+	SYBASE
