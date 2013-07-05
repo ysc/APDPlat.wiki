@@ -14,6 +14,8 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E6%95%B0%E6%8D%AE%E5%BA%93" target="_blank">支持的数据库</a>
 
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%AF%B9%E9%85%8D%E7%BD%AE%E4%BF%A1%E6%81%AF%E8%BF%9B%E8%A1%8C%E5%8A%A0%E5%AF%86" target="_blank">如何对配置信息进行加密</a>
+
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE" target="_blank">如何贡献</a>
