@@ -78,3 +78,5 @@
     在项目APDPlat_Web上单击右键 -> Debug As -> Debug on Server -> 选择刚配置的tomcat -> Finish
 
     在项目APDPlat_Core、APDPlat_Module以及APDPlat_Web的JAVA源代码中打上断点即可调试
+
+10、如果以后的maven依赖jar包有变化，则需要重新执行第3步：生成eclipse项目配置文件，第4步：构建项目，下载依赖JAR包，然后在eclipse的3个项目上单击右键 -> Refresh
