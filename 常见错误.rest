@@ -1,3 +1,5 @@
+这里没有列出的错误请查看：https://github.com/ysc/APDPlat/issues
+
 1、第一次导入数据失败
 
     问题描述：
