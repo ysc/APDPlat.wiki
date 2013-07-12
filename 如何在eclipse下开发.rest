@@ -39,13 +39,17 @@
 
     cd..
 
+4、构建项目，下载依赖JAR包
+
+    打开命令行终端，切换到刚检出的APDPlat目录，执行
+
     mvn install
 
-4、一次性导入3个模块
+5、一次性导入3个模块
 
     File -> Import... -> General -> Existing Projects into Workspace -> Select root directory: -> Browse... -> 选中刚检出的APDPlat目录 -> 确定 -> Finish
 
-5、配置文件编码和依赖库文件
+6、配置项目文件编码和依赖库文件
 
     在项目APDPlat_Core上单击右键 -> Properties -> Resource -> Text file encoding -> Other: UTF-8
 
@@ -57,11 +61,11 @@
 
     以后如果修改了代码，可以在项目APDPlat_Core、APDPlat_Module以及APDPlat_Web下的pom.xml上单击右键 -> Run As -> Maven install来使更改生效
 
-6、使用maven插件jetty来运行WEB项目
+7、使用maven插件jetty来运行WEB项目
 
     在项目APDPlat_Web下的pom.xml上单击右键 -> Run As -> Maven build... -> 在Goals后面的文本框中输入：jetty:run-war -> Run （执行此步骤之后，会在 Run Configurations... -> 左部Maven Build 下创建运行配置 APDPlat_Web ，以后运行WEB SERVER则运行此配置即可）
 
-7、使用eclipse的tomcat来运行WEB项目
+8、使用eclipse的tomcat来运行WEB项目
 
     Window -> Preferences -> Server -> Runtime Environments -> Add... -> Apache Tomcat v7.0 -> Next -> 输入tomcat名称、目录以及JRE（JRE要选择JDK7的安装目录）-> Finish
 
