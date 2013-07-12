@@ -71,6 +71,8 @@
 
     在项目APDPlat_Web上单击右键 -> Run As -> Run on Server -> 选择刚配置的tomcat -> Finish
 
+    修改源代码不用重启就能生效
+
 9、调试
 
     在项目APDPlat_Web上单击右键 -> Debug As -> Debug on Server -> 选择刚配置的tomcat -> Finish
