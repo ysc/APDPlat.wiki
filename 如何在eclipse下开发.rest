@@ -70,3 +70,9 @@
     Window -> Preferences -> Server -> Runtime Environments -> Add... -> Apache Tomcat v7.0 -> Next -> 输入tomcat名称、目录以及JRE（JRE要选择JDK7的安装目录）-> Finish
 
     在项目APDPlat_Web上单击右键 -> Run As -> Run on Server -> 选择刚配置的tomcat -> Finish
+
+9、调试
+
+    在项目APDPlat_Web上单击右键 -> Debug As -> Debug on Server -> 选择刚配置的tomcat -> Finish
+
+    在项目APDPlat_Core、APDPlat_Module以及APDPlat_Web的JAVA源代码中打上断点即可调试
