@@ -21,7 +21,23 @@
 
     打开命令行终端，切换到刚检出的APDPlat目录，执行
 
+    cd APDPlat_Core
+
     mvn eclipse:eclipse
+
+    cd..
+
+    cd APDPlat_Module
+
+    mvn eclipse:eclipse
+
+    cd..
+
+    cd APDPlat_Web
+
+    mvn eclipse:eclipse -Dwtpversion=1.0
+
+    cd..
 
     mvn install
 
