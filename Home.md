@@ -50,8 +50,6 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E8%B4%A8%E9%87%8F" target="_blank">代码质量</a>
 
-<a href="http://221.194.43.8:9000/" target="_blank">在线查看代码质量</a>
-
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE" target="_blank">如何贡献</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E8%87%AA%E5%B7%B1Fork%E7%9A%84%E4%BB%A3%E7%A0%81" target="_blank">如何更新自己Fork的代码</a>
