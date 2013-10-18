@@ -10,6 +10,8 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97" target="_blank">入门指南</a>
 
+<a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3BUG%EF%BC%9F" target="_blank">如何解决BUG？</a>
+
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">如何在eclipse下开发（给不用Netbeans的朋友准备的）</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/TortoiseGit%E5%AF%86%E9%92%A5%E7%9A%84%E9%85%8D%E7%BD%AE" target="_blank">TortoiseGit密钥的配置</a>
