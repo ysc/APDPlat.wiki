@@ -1,4 +1,4 @@
-以用户appframe为例子：
+以GitHub用户appframe为例子，在你操作的时候要把下面的GitHub用户名appframe换成你自己的GitHub用户名：
 
 注意事项：在更新自己Fork的代码之前，需要先把自己在本地的更改进行提交。
 
