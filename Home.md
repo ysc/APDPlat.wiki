@@ -44,6 +44,8 @@
 
 <a href="http://pan.baidu.com/share/link?shareid=3429368996&uk=3157595467" target="_blank">APDPlat表结构MySQL</a>
 
+<a href="http://yangshangchuan.iteye.com/blog/1974027" target="_blank">APDPlat的日志国际化实现方式</a>
+
 # 定制开发
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
