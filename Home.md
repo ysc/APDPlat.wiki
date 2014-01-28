@@ -46,6 +46,8 @@
 
 <a href="http://yangshangchuan.iteye.com/blog/1974027" target="_blank">APDPlat的日志国际化实现方式</a>
 
+<a href="http://yangshangchuan.iteye.com/blog/2010571" target="_blank">APDPlat中业务日志和监控日志的设计与实现</a>
+
 # 定制开发
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
