@@ -44,6 +44,8 @@
 
 <a href="http://pan.baidu.com/share/link?shareid=3429368996&uk=3157595467" target="_blank">APDPlat表结构MySQL</a>
 
+<a href="http://yangshangchuan.iteye.com/blog/2010734" target="_blank">APDPlat中领域模型的自描述机制与事件通知机制</a>
+
 <a href="http://yangshangchuan.iteye.com/blog/1974027" target="_blank">APDPlat的日志国际化实现方式</a>
 
 <a href="http://yangshangchuan.iteye.com/blog/2010571" target="_blank">APDPlat中业务日志和监控日志的设计与实现</a>
