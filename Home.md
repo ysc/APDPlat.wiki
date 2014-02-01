@@ -38,7 +38,7 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/APDPlat%E6%BC%94%E7%A4%BA%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E" target="_blank">APDPlat 演示版本下载使用说明</a>
 
-# 架构设计
+# 架构设计实现
 
 <a href="http://pan.baidu.com/share/link?shareid=346617&uk=3157595467#dir/path=%2Fuml%E8%AE%BE%E8%AE%A1%E5%9B%BE" target="_blank">APDPlat UML设计图</a>
 
