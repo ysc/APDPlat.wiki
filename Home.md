@@ -44,6 +44,8 @@
 
 <a href="http://pan.baidu.com/share/link?shareid=3429368996&uk=3157595467" target="_blank">APDPlat表结构MySQL</a>
 
+<a href="http://yangshangchuan.iteye.com/blog/2010808" target="_blank">APDPlat的系统启动和关闭流程剖析</a>
+
 <a href="http://yangshangchuan.iteye.com/blog/2010734" target="_blank">APDPlat中领域模型的自描述机制与事件通知机制</a>
 
 <a href="http://yangshangchuan.iteye.com/blog/2010755" target="_blank">APDPlat拓展搜索之集成ElasticSearch</a>
