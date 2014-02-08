@@ -48,6 +48,8 @@
 
 <a href="http://yangshangchuan.iteye.com/blog/2010734" target="_blank">APDPlat中领域模型的自描述机制与事件通知机制</a>
 
+<a href="http://yangshangchuan.iteye.com/blog/2012220" target="_blank">APDPlat如何自动建库建表并初始化数据？</a>
+
 <a href="http://yangshangchuan.iteye.com/blog/2010755" target="_blank">APDPlat拓展搜索之集成ElasticSearch</a>
 
 <a href="http://yangshangchuan.iteye.com/blog/2010760" target="_blank">APDPlat拓展搜索之集成Solr</a>
