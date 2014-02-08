@@ -62,6 +62,8 @@
 
 <a href="http://yangshangchuan.iteye.com/blog/2010750" target="_blank">APDPlat中备份文件异地容灾机制之FTP上传</a>
 
+<a href="http://yangshangchuan.iteye.com/blog/2012401" target="_blank">APDPlat中的机器码生成机制</a>
+
 # 定制开发
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
