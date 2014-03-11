@@ -50,6 +50,8 @@
 
 <a href="http://yangshangchuan.iteye.com/blog/2012220" target="_blank">APDPlat如何自动建库建表并初始化数据？</a>
 
+<a href="http://yangshangchuan.iteye.com/blog/2029367" target="_blank">APDPlat中的用户密码安全策略</a>
+
 <a href="http://yangshangchuan.iteye.com/blog/2010755" target="_blank">APDPlat拓展搜索之集成ElasticSearch</a>
 
 <a href="http://yangshangchuan.iteye.com/blog/2010760" target="_blank">APDPlat拓展搜索之集成Solr</a>
