@@ -24,7 +24,7 @@ Windows:
 4. 解压APDPlat-master.zip到当前文件夹
 5. 进入文件夹APDPlat-master，双击运行startup.bat
 
-运行startup脚本后，Maven会自动下载第三方依赖jar包、编译代码、运行单元测试、复制类文件和资源并生成jar包和war包、部署War包、启动jetty应用服务器，APDPlat会自动启动HSQLDB内存数据库（关闭应用后数据丢失，非持久化）、自动创建数据库和表、自动导入初始数据。
+运行startup脚本后，Maven会自动下载第三方依赖jar包、编译代码、运行单元测试、复制类文件和资源并生成jar包和war包、部署war包、启动jetty应用服务器，APDPlat会自动启动HSQLDB内存数据库（关闭应用后数据丢失，非持久化）、自动创建数据库和表、自动导入初始数据。
 
 启动过程会比较长，请耐心等待，如果启动过程没有报错并最终提示：
 
