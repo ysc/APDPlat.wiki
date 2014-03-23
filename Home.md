@@ -24,7 +24,15 @@ Windows:
 4. 解压APDPlat-master.zip到当前文件夹
 5. 进入文件夹APDPlat-master，双击运行startup.bat
 
-启动完毕后打开浏览器访问：<a href="http://localhost:8080/APDPlat_Web" target="_blank">http://localhost:8080/APDPlat_Web</a>
+运行startup脚本后，Maven会自动下载第三方依赖jar包、编译代码、运行单元测试、复制类文件和资源并生成jar包和war包、部署War包、启动jetty应用服务器，APDPlat会自动启动HSQLDB内存数据库（关闭应用后数据丢失，非持久化）、自动创建数据库和表、自动导入初始数据。
+
+启动过程会比较长，请耐心等待，如果启动过程没有报错并最终提示：
+
+[INFO] Started SelectChannelConnector@0.0.0.0:8080
+
+[INFO] Started Jetty Server
+
+那就说明启动成功，接下来就可以打开浏览器访问：<a href="http://localhost:8080/APDPlat_Web" target="_blank">http://localhost:8080/APDPlat_Web</a>
 
 利用机器码计算注册码的页面地址为：<a href="http://localhost:8080/APDPlat_Web/public/reg.jsp" target="_blank">http://localhost:8080/APDPlat_Web/public/reg.jsp</a>
 # 二次开发
