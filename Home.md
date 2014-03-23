@@ -6,9 +6,31 @@
 
 # 快速开始
 
+Linux:
+
+1. apt-get install openjdk-7-jdk
+2. apt-get install git
+3. apt-get install maven2
+4. git clone https://github.com/ysc/APDPlat.git
+5. cd APDPlat
+6. chmod +x startup.sh
+7. ./startup.sh
+
+Windows:
+
+1. 下载并安装JDK8（至少要JDK7），<a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">下载地址</a>
+2. 下载并解压Maven 3.2.1，将解压后的apache-maven-3.2.1/bin目录加入Path环境变量，<a href="http://maven.apache.org/download.cgi" target="_blank">下载地址</a>
+3. 下载最新的源代码，<a href="https://codeload.github.com/ysc/APDPlat/zip/master" target="_blank">下载地址</a>
+4. 解压APDPlat-master.zip到当前文件夹
+5. 进入文件夹APDPlat-master，双击运行startup.bat
+
+# 二次开发
+
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">新手必看</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97" target="_blank">入门指南</a>
+
+<a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3BUG%EF%BC%9F" target="_blank">如何解决BUG？</a>
 
@@ -34,7 +56,7 @@
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E9%83%A8%E7%BD%B2%E5%88%B0Ubuntu%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%BA%8B%E9%A1%B9" target="_blank">部署到Ubuntu的性能优化事项</a>
 
-# 快速下载
+# 演示版本
 
 <a href="https://github.com/ysc/APDPlat/wiki/APDPlat%E6%BC%94%E7%A4%BA%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E" target="_blank">APDPlat 演示版本下载使用说明</a>
 
@@ -65,10 +87,6 @@
 <a href="http://yangshangchuan.iteye.com/blog/2010750" target="_blank">APDPlat中备份文件异地容灾机制之FTP上传</a>
 
 <a href="http://yangshangchuan.iteye.com/blog/2012401" target="_blank">APDPlat中的机器码生成机制</a>
-
-# 定制开发
-
-<a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90" target="_blank">代码生成</a>
 
 # 参与开发
 
