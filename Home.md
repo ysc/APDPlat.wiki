@@ -24,6 +24,9 @@ Windows:
 4. 解压APDPlat-master.zip到当前文件夹
 5. 进入文件夹APDPlat-master，双击运行startup.bat
 
+启动完毕后打开浏览器访问：<a href="http://localhost:8080/APDPlat_Web" target="_blank">http://localhost:8080/APDPlat_Web</a>
+
+利用机器码计算注册码的页面地址为：<a href="http://localhost:8080/APDPlat_Web/public/reg.jsp" target="_blank">http://localhost:8080/APDPlat_Web/public/reg.jsp</a>
 # 二次开发
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E6%96%B0%E6%89%8B%E5%BF%85%E7%9C%8B" target="_blank">新手必看</a>
