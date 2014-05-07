@@ -25,7 +25,8 @@ APDPlat演示版本下载：
 
 运行未集成JRE的APDPlat演示版本的前提条件：
 
-    系统已经安装好JDK7并配置好JAVA_HOME。需要注意的是：如果指定了JRE_HOME，则其值只能为jdk1.7.0_17/jre。
+    系统已经安装好JDK7并配置好JAVA_HOME。
+    需要注意的是：如果指定了JRE_HOME，则其值只能为jdk1.7.0_17/jre。
 
 运行APDPlat演示版本的方法：
   
