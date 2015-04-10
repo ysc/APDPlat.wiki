@@ -8,7 +8,7 @@
 
 Linux:
 
-1. apt-get install openjdk-7-jdk
+1. apt-get install openjdk-8-jdk
 2. apt-get install git
 3. apt-get install maven2
 4. git clone https://github.com/ysc/APDPlat.git
@@ -18,7 +18,7 @@ Linux:
 
 Windows:
 
-1. 下载并安装JDK8（至少要JDK7），<a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">下载地址</a>
+1. 下载并安装JDK8（至少要JDK8），<a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">下载地址</a>
 2. 下载并解压Maven 3.2.1，将解压后的apache-maven-3.2.1/bin目录加入Path环境变量，<a href="http://maven.apache.org/download.cgi" target="_blank">下载地址</a>
 3. 下载最新的源代码，<a href="https://codeload.github.com/ysc/APDPlat/zip/master" target="_blank">下载地址</a>
 4. 解压APDPlat-master.zip到当前文件夹
