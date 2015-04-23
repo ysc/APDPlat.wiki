@@ -99,6 +99,16 @@ Windows:
 
 <a href="http://yangshangchuan.iteye.com/blog/2012401" target="_blank">APDPlat中的机器码生成机制</a>
 
+<a href="http://my.oschina.net/apdplat/blog/403561" target="_blank">struts2和spring mvc，孰优孰劣？</a>
+
+<a href="http://my.oschina.net/apdplat/blog/404695" target="_blank">关于解析配置文件的一点思考</a>
+
+<a href="http://my.oschina.net/apdplat/blog/405306" target="_blank">如何在你的应用中使用Jasypt来保护你的数据库用户名和密码</a>
+
+<a href="http://my.oschina.net/apdplat/blog/402634" target="_blank">如何使用Intellij IDEA开发Maven项目？</a>
+
+<a href="http://my.oschina.net/apdplat/blog/403394" target="_blank">如何使用Eclipse在Github上开发使用Java8的Maven项目？</a>
+
 # 参与开发
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E8%B4%A8%E9%87%8F" target="_blank">代码质量</a>
