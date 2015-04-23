@@ -109,6 +109,8 @@ Windows:
 
 <a href="http://my.oschina.net/apdplat/blog/405306" target="_blank">如何在你的应用中使用Jasypt来保护你的数据库用户名和密码</a>
 
+<a href="http://my.oschina.net/apdplat/blog/396415" target="_blank">给JAVA源代码文件统一地添加licence信息头</a>
+
 # 参与开发
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E4%BB%A3%E7%A0%81%E8%B4%A8%E9%87%8F" target="_blank">代码质量</a>
