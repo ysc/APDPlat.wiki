@@ -47,6 +47,10 @@ Windows:
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8eclipse%E4%B8%8B%E5%BC%80%E5%8F%91" target="_blank">如何在eclipse下开发（给不用Netbeans的朋友准备的）</a>
 
+<a href="http://my.oschina.net/apdplat/blog/402634" target="_blank">如何使用Intellij IDEA开发Maven项目？</a>
+
+<a href="http://my.oschina.net/apdplat/blog/403394" target="_blank">如何使用Eclipse在Github上开发使用Java8的Maven项目？</a>
+
 <a href="https://github.com/ysc/APDPlat/wiki/TortoiseGit%E5%AF%86%E9%92%A5%E7%9A%84%E9%85%8D%E7%BD%AE" target="_blank">TortoiseGit密钥的配置</a>
 
 <a href="https://github.com/ysc/APDPlat/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF" target="_blank">常见错误</a>
@@ -104,10 +108,6 @@ Windows:
 <a href="http://my.oschina.net/apdplat/blog/404695" target="_blank">关于解析配置文件的一点思考</a>
 
 <a href="http://my.oschina.net/apdplat/blog/405306" target="_blank">如何在你的应用中使用Jasypt来保护你的数据库用户名和密码</a>
-
-<a href="http://my.oschina.net/apdplat/blog/402634" target="_blank">如何使用Intellij IDEA开发Maven项目？</a>
-
-<a href="http://my.oschina.net/apdplat/blog/403394" target="_blank">如何使用Eclipse在Github上开发使用Java8的Maven项目？</a>
 
 # 参与开发
 
